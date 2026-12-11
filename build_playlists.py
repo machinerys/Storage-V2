@@ -15,8 +15,8 @@ M3U_SOURCES = [
     "https://raw.githubusercontent.com/Mrbotrx/Ayna_Ott-V2/refs/heads/main/Playlist/bdottkbprotv.m3u",  # 4
     "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/IPTV-Playlist.m3u",  # 5
     "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/International-Playlist.m3u",  # 6
-    "",  # 7
-    "",  # 8
+    "https://iptv-org.github.io/iptv/countries/bd.m3u",  # 7
+    "https://iptv-org.github.io/iptv/countries/in.m3u",  # 8
     "",  # 9
     "",  # 10
     "",  # 11
