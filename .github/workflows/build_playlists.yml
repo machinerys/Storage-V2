@@ -1,0 +1,32 @@
+name: Build Working IPTV Playlists
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run playlist builder
+        run: python build_playlists.py
+
+      - name: Commit and push updated playlists
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add playlists/*.m3u
+          git diff --staged --quiet || git commit -m "Auto update working IPTV playlists"
+          git push
