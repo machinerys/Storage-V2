@@ -17,7 +17,7 @@ M3U_SOURCES = [
     "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/International-Playlist.m3u",  # 6
     "https://iptv-org.github.io/iptv/countries/bd.m3u",  # 7
     "https://iptv-org.github.io/iptv/countries/in.m3u",  # 8
-    "",  # 9
+    "https://raw.githubusercontent.com/iptvmaxmupro/Iptvmaxm3upro/refs/heads/main/BDIX%20SUPER%20FAST%20SERVER%20%F0%9F%94%A5%F0%9F%94%A5.m3u",  # 9
     "",  # 10
     "",  # 11
     "",  # 12
