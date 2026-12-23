@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-23 14:46
+# Last Updated (UTC): 2026-12-23 16:41
 
 #EXTINF:-1 tvg-name="IPTV LINKS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="KB PRO TV",IPTV LINKS
 https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
@@ -73,6 +73,10 @@ https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",BTV CTG
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
+#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",Sangeet Bangla
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+#EXTINF:-1 tvg-name="News" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",News
+https://tvsen7.aynaott.com/BBCNews/index.m3u8
 #EXTINF:-1 tvg-name="DW News" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",DW News
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 #EXTINF:-1 tvg-name="CNN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",CNN
@@ -149,6 +153,8 @@ https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",Animal Planet HD
 https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
+#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",Goldmines
+https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 #EXTINF:-1 tvg-name="Bahrain Sports 1" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",Bahrain Sports 1
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Goal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Uncategorized",Goal TV
@@ -273,6 +279,8 @@ https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://live.skystream.in/live/southvsnklm/index.m3u8
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Entertainment",Sony Entertainment Television HD (1080p)
 http://38.96.178.205/SONYHD/index.m3u8
+#EXTINF:-1 tvg-name="Raj TV (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Entertainment",Raj TV (1080p)
+https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
 #EXTINF:-1 tvg-name="Hi Dost! (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Entertainment",Hi Dost! (720p)
 https://cdn.pishow.tv/ott/live/224/master.m3u8
 #EXTINF:-1 tvg-name="Manoranjan TV (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Entertainment",Manoranjan TV (720p)
@@ -489,6 +497,8 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
 #EXTINF:-1 tvg-name="South Station (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Movies",South Station (1080p)
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
+#EXTINF:-1 tvg-name="Raj Digital Plus (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Movies",Raj Digital Plus (1080p)
+https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
 #EXTINF:-1 tvg-name="The Movie Club (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Movies",The Movie Club (1080p)
 https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 #EXTINF:-1 tvg-name="Movie Punjab (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Movies",Movie Punjab (720p)
@@ -605,6 +615,8 @@ https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
 https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
 #EXTINF:-1 tvg-name="B4U Music (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Music",B4U Music (576p)
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
+#EXTINF:-1 tvg-name="Raj Musix Tamil (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Music",Raj Musix Tamil (1080p)
+https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
 #EXTINF:-1 tvg-name="Steelbird Music (720p) [Not 24/7]" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Music",Steelbird Music (720p) [Not 24/7]
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 #EXTINF:-1 tvg-name="Punjabi Music HD (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Music",Punjabi Music HD (720p)
@@ -671,9 +683,7 @@ https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/mast
 https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
 #EXTINF:-1 tvg-name="Republic Bharat (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",Republic Bharat (576p)
 https://cdn.pishow.tv/ott/live/1053/master.m3u8
-#EXTINF:-1 tvg-name="Times Now Navbharat HD (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",Times Now Navbharat HD (1080p)
-https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
-#EXTINF:-1 tvg-name="Times Now Navbharat (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Times Now Navbharat (1080p)
+#EXTINF:-1 tvg-name="Times Now Navbharat (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",Times Now Navbharat (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
 #EXTINF:-1 tvg-name="ABP News (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",ABP News (1080p)
 https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
@@ -815,6 +825,8 @@ https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
 #EXTINF:-1 tvg-name="Vision (India) (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Vision (India) (576p)
 http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Oli TV (India) (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Oli TV (India) (1080p)
+https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-name="Metro TV (India) (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Metro TV (India) (1080p)
 https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 #EXTINF:-1 tvg-name="Mercy TV (India) (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Mercy TV (India) (1080p)
@@ -831,8 +843,6 @@ http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
 #EXTINF:-1 tvg-name="Aastha Prime 1 (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Aastha Prime 1 (720p)
 https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8
-#EXTINF:-1 tvg-name="Aastha HD (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Aastha HD (720p)
-https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
 #EXTINF:-1 tvg-name="Gyandarshan (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Gyandarshan (720p)
 https://cdn.pishow.tv/ott/live/14/master.m3u8
 #EXTINF:-1 tvg-name="Aastha Telugu (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Aastha Telugu (720p)
@@ -849,6 +859,8 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/218f9e64bdce42369500e93cff50572f/in
 https://cdn.pishow.tv/ott/live/1453/master.m3u8
 #EXTINF:-1 tvg-name="Aastha (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Aastha (576p)
 https://cdn.pishow.tv/ott/live/1454/master.m3u8
+#EXTINF:-1 tvg-name="Aastha Tamil (480p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Aastha Tamil (480p)
+https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Total Bhakti (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",Total Bhakti (1080p)
 https://d34z4embz0hjf6.cloudfront.net/out/v1/d55b3323a9f142638f897378f0b526fe/index.m3u8
 #EXTINF:-1 tvg-name="ZB Bhakti (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Devotional",ZB Bhakti (720p)
@@ -1389,8 +1401,6 @@ http://103.67.97.45:81/0.ts
 http://103.67.97.46/0.ts
 #EXTINF:-1 tvg-name="Khushboo Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",Khushboo Bangla
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
-#EXTINF:-1 tvg-name="KTV Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",KTV Bangla
-https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
 #EXTINF:-1 tvg-name="Mon Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",Mon Bangla
 http://115.187.41.216:8080/hls/montvbangla/index.m3u8
 #EXTINF:-1 tvg-name="NK TV Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",NK TV Bangla
@@ -1401,7 +1411,7 @@ https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453
 https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
 #EXTINF:-1 tvg-name="Sananda TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",Sananda TV
 http://115.187.41.216:8080/sanandatv.ts
-#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",Sangeet Bangla
+#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Sangeet Bangla
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 #EXTINF:-1 tvg-name="SNB Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Bangla",SNB Cinema
 http://103.182.83.246/hls/snbcinema.m3u8
@@ -1439,7 +1449,7 @@ https://live.ekamraott.com/cynema/cynema/index.m3u8
 https://live.ekamraott.com/manoranjan/manoranjan/index.m3u8
 #EXTINF:-1 tvg-name="Epic Bhojpuri" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Movies",Epic Bhojpuri
 https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
-#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Movies",Goldmines
+#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Goldmines
 https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Goldmines Movies 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Movies",Goldmines Movies 2
 https://cdn.pishow.tv/ott/live/1460/master.m3u8
@@ -1535,6 +1545,8 @@ https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 https://live.skystream.in/live/newsstar2924/index.m3u8
 #EXTINF:-1 tvg-name="NH BollyRaga" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Music",NH BollyRaga
 https://cc-up9j649x4thrj.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/SBUM/RunnTV/BollyRaga_IN/BollyRaga_IN.m3u8
+#EXTINF:-1 tvg-name="Oli TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Music",Oli TV
+https://live.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-name="Only Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Music",Only Music
 https://livestream.unlimitedcdn.com/onlymusic/index.m3u8
 #EXTINF:-1 tvg-name="Oye Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Music",Oye Music
@@ -1759,6 +1771,8 @@ https://30a-tv.com/feeds/vidaa/golf.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 #EXTINF:-1 tvg-name="ACC Digital Network" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="ACE TV Sports" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ACE TV Sports
+https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-name="ACI Sport TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:-1 tvg-name="Al Iraqia Sport" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",Al Iraqia Sport
@@ -1799,6 +1813,8 @@ http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 #EXTINF:-1 tvg-name="DraftKings Network" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",DraftKings Network
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+#EXTINF:-1 tvg-name="ESPN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ESPN
+http://212.5.144.156:8080/espn/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",ESPN 3
@@ -1879,8 +1895,6 @@ http://team-tv.co:81/milan/index.m3u8
 https://streams2.sofast.tv/ptnr-sportstrible/title-MMA_Sportstrible/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f6b049e4-885e-4551-85ac-8eef0b33d3a2/playlist.m3u8
 #EXTINF:-1 tvg-name="MNB Sport" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",MNB Sport
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 tvg-name="MRTV Sports" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",MRTV Sports
-https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-name="MSG SportsZone" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",MSG SportsZone
 https://d2a31kzot4f8t3.cloudfront.net/v1/amc_msgsportszone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="MTRSPT1" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Sports",MTRSPT1
@@ -2137,8 +2151,6 @@ https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 https://movil.ejeserver.com/live/mas23tv.m3u8
 #EXTINF:-1 tvg-name="Med Muzik" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Med Muzik
 http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-name="Metaleitor TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Metaleitor TV
-https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-name="Mi Musica Salsa" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Mi Musica Salsa
 http://38.134.250.110:8000/play/a02m/index.m3u8
 #EXTINF:-1 tvg-name="Mooz Dance" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Mooz Dance
@@ -2171,8 +2183,6 @@ https://mytime-tcl.amagi.tv/playlist.m3u8
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Navahang TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Navahang TV
 https://hls.navahang.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="NOST" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",NOST
-https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Number 1 Dance" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 tvg-name="Ocko Black" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Ocko Black
@@ -2225,6 +2235,8 @@ https://streaming.thestream.cyou/live/7009.m3u8
 https://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+#EXTINF:-1 tvg-name="Sony Movies Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Sony Movies Latin America
+http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-name="Star Action" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Star Action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-name="Starz West" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Starz West
@@ -2281,6 +2293,8 @@ https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 tvg-name="VM Latino" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",VM Latino
 http://45.163.139.42:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel Mexico" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Warner Channel Mexico
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 tvg-name="Wild West TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Wild West TV
 https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="Ócko" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Ócko
@@ -2417,6 +2431,8 @@ https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 http://45.228.234.30:16000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Disney Channel
+http://212.5.144.156:8080/disney/index.m3u8
 #EXTINF:-1 tvg-name="Disney Jr" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Disney Jr
 http://190.93.224.42/DISNEY-JR/index.m3u8
 #EXTINF:-1 tvg-name="Disney XD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Disney XD
@@ -2648,6 +2664,8 @@ https://cdn.pishow.tv/ott/live/987/master.m3u8
 #EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Balle Balle
 https://fta.ektv.in/live/365/master.m3u8
 #EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Balle Balle
+https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8
+#EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Balle Balle
 https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS 1" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",beIN SPORTS 1
 http://s.only4.tv/5588/index.m3u8
@@ -2679,6 +2697,8 @@ https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 #EXTINF:-1 tvg-name="Channel I" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Channel I
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 tvg-name="Channel S" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Channel S
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8
 #EXTINF:-1 tvg-name="Channel S" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Channel S
 https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Channel S" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Channel S
@@ -2755,8 +2775,6 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
 #EXTINF:-1 tvg-name="Dhoom Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Dhoom Music
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Discover Pakistan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Discover Pakistan
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="DTV USA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",DTV USA
 https://cdn.dtvusa.com/dtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="E24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",E24
@@ -2917,12 +2935,16 @@ https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/f935ee75-bf1b-4bf6-a30c-1f096a0083c5/0.m3u8
 #EXTINF:-1 tvg-name="Nicktoons" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Nicktoons
 https://tvsen5.aynaott.com/nicktoons/index.m3u8
+#EXTINF:-1 tvg-name="NRB TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",NRB TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Oscar Movies Bhojpuri" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Oscar Movies Bhojpuri
 https://fta.ektv.in/live/348/master.m3u8
 #EXTINF:-1 tvg-name="Pardesi TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Pardesi TV
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Peace TV Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-name="Peace TV Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Peace TV Bangla
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8
 #EXTINF:-1 tvg-name="Peace TV English" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Peace TV English
 http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-name="Peace TV English" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Peace TV English
@@ -3041,8 +3063,6 @@ https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
 https://fta.ektv.in/live/712/master.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Setanta Sports 2
 http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-name="Shanson TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Shanson TV
-http://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Sharjah Radio Quran" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Sharjah Radio Quran
 http://66.45.232.131:9994/;stream.mp3
 #EXTINF:-1 tvg-name="Shemaroo Josh" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Shemaroo Josh
@@ -3127,8 +3147,6 @@ http://a-edge.bliscdn.com/Visionbeats/tracks-v1a1/mono.m3u8
 https://wildearth-plex.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-name="Zee Action" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Zee Action
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/967.ts
-#EXTINF:-1 tvg-name="Zee Anmol" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Zee Anmol
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts
 #EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Zee Bangla
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts
 #EXTINF:-1 tvg-name="Zoom" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Zoom
@@ -3161,16 +3179,12 @@ http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
 #EXTINF:-1 tvg-name="BEIN SPORTS 5" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",BEIN SPORTS 5
 http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
-#EXTINF:-1 tvg-name="beIN SPORTS 6" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",beIN SPORTS 6
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78383.ts
 #EXTINF:-1 tvg-name="Channel I" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Channel I
 https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
 #EXTINF:-1 tvg-name="DD Girnar" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",DD Girnar
 https://fta.ektv.in/live/368/master.m3u8
 #EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Goldmines
 https://tvsen6.aynaott.com/hKrngve2/index.m3u8
-#EXTINF:-1 tvg-name="Izzah TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Izzah TV
-https://streaming.radiosalamjambi.com/izzahtv.m3u8
 #EXTINF:-1 tvg-name="JA TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",JA TV
 https://dish.porosh.com.bd/hls/jtvnews.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Love Nature
@@ -3193,6 +3207,8 @@ https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine Canal" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Argentina",Cine Canal
 https://epg.pw/stream/21bedc2ca5ee8059d9421c35c4d8962ed8af45880e23656a79972d995157f21b.m3u8
+#EXTINF:-1 tvg-name="Cine.Ar" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Argentina",Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-name="Cosmos Tv" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Argentina",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 Argentina" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Argentina",ESPN 2 Argentina
@@ -3383,6 +3399,8 @@ https://vdochile.com:3864/stream/play.m3u8
 https://streaming.purum.cl/ritoquetv/index.m3u8
 #EXTINF:-1 tvg-name="Sabor TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Chile",Sabor TV
 https://v1.tustreaming.cl/sabortv/index.m3u8
+#EXTINF:-1 tvg-name="Sensacion Costa" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Chile",Sensacion Costa
+https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTINF:-1 tvg-name="Solo Bailalo" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Chile",Solo Bailalo
 https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8
 #EXTINF:-1 tvg-name="TCM Latin America Chile" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Chile",TCM Latin America Chile
@@ -3531,6 +3549,8 @@ https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel (Italy)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Discovery Channel (Italy)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Discovery Channel (United States)
+http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Discovery Channel Latin America
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Science Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Discovery Science Latin America
@@ -3563,12 +3583,18 @@ http://138.121.15.230:9002/HISTORY-2/index.m3u8
 http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-name="History (Hungary)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",History (Hungary)
 http://88.212.7.14/live/history_hun/index.m3u8
+#EXTINF:-1 tvg-name="History (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",History (United States)
+http://212.5.144.156:8080/history/index.m3u8
+#EXTINF:-1 tvg-name="History Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",History Latin America
+http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-name="Into Crime" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Investigation Discovery (Czech Republic)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Investigation Discovery (Czech Republic)
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="Investigation Discovery (Hungary)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Investigation Discovery (Hungary)
 http://88.212.7.14/live/id_hun/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Investigation Discovery (United States)
+http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 tvg-name="INWILD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",INWILD
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-name="Italiana" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",Italiana
@@ -3593,6 +3619,8 @@ http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic (Mexico)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",National Geographic (Mexico)
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",National Geographic (United States)
+http://212.5.144.156:8080/natgeo/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic Wild (Czech Republic)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",National Geographic Wild (Czech Republic)
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 #EXTINF:-1 tvg-name="National Geographic Wild (Hungary)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Documentary & Wildlife",National Geographic Wild (Hungary)
@@ -3809,6 +3837,8 @@ https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8
 https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-hd-2/index.m3u8
 #EXTINF:-1 tvg-name="APN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",APN
 https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+#EXTINF:-1 tvg-name="Big Magic" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",Big Magic
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/355253.ts
 #EXTINF:-1 tvg-name="BT TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",BT TV
 https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-name="BVG" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",BVG
@@ -3857,6 +3887,8 @@ https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
 https://stream.ottlive.co.in/nkrtv/index.m3u8
 #EXTINF:-1 tvg-name="Odisha TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",Odisha TV
 https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Periyar Vision" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",Periyar Vision
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
 #EXTINF:-1 tvg-name="Raftaar Media" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Indian Entertainment",Raftaar Media
 https://mumt04.tangotv.in/m18aqlK4RAFTAARMEDIA/index.m3u8
 #EXTINF:-1 tvg-name="Rengoni TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Rengoni TV
@@ -4031,6 +4063,8 @@ http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 tvg-name="TVONE Nicaragua" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",TVONE Nicaragua
 https://hdbox.chunklistv.com/live?stream=tvone
+#EXTINF:-1 tvg-name="VAM TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",VAM TV
+https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 #EXTINF:-1 tvg-name="Venus Media" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",Venus Media
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 tvg-name="VIP TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="International",VIP TV
@@ -4073,8 +4107,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 https://sltwohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="T2 TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Iran",T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Tamasha" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Iran",Tamasha
-https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Ishtar TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Iraq",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 tvg-name="7 RadioVisione" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Italy",7 RadioVisione
@@ -4095,8 +4127,6 @@ https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
 http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:-1 tvg-name="m2o TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Italy",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
-#EXTINF:-1 tvg-name="R101 TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Italy",R101 TV
-https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Radiofreccia" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Italy",Radiofreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-name="RadioItaliaTV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Italy",RadioItaliaTV
@@ -4171,7 +4201,7 @@ https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Discovery Kids Latin America Colombia
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Disney Channel
+#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Disney Channel
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 #EXTINF:-1 tvg-name="Disney Channel (Bulgaria)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Disney Channel (Bulgaria)
 http://87.120.179.187:8000/play/a010
@@ -4211,6 +4241,8 @@ http://88.212.7.14/live/minimax_hun/index.m3u8
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 tvg-name="Nick Jr. (Italy)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Nick Jr. (Italy)
 http://102.129.186.182:81/nick/index.m3u8
+#EXTINF:-1 tvg-name="Nick Jr. (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Nick Jr. (United States)
+http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon (Brazil)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Nickelodeon (Brazil)
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon (Czech Republic)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Kids",Nickelodeon (Czech Republic)
@@ -4325,6 +4357,8 @@ https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558
 https://jmp2.uk/stvp-CABB2600018T4
 #EXTINF:-1 tvg-name="HUM Masala" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",HUM Masala
 https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8
+#EXTINF:-1 tvg-name="Jeremiah TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Pakistani",Jeremiah TV
+https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 #EXTINF:-1 tvg-name="Super Q Panama" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Panama",Super Q Panama
 https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8
 #EXTINF:-1 tvg-name="La Fabulosa TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Peru",La Fabulosa TV
@@ -4857,6 +4891,10 @@ http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-name="Cine Sony" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cine Sony
 http://186.148.196.82:8001/play/a0a4
+#EXTINF:-1 tvg-name="Cine Terror BR" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cine Terror BR
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:-1 tvg-name="Cinecanal" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cinecanal
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1 tvg-name="Cinecanal Pacific" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cinecanal Pacific
 http://138.121.15.230:9002/CINECANAL/index.m3u8
 #EXTINF:-1 tvg-name="Cinemax (United States) West" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cinemax (United States) West
@@ -4881,8 +4919,6 @@ https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 http://23.237.104.106:8080/USA_CMT/index.m3u8
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Comedy Central
 http://190.60.32.178:8178/play/a0eh/index.m3u8
-#EXTINF:-1 tvg-name="Comedy TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Comedy TV
-https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Concert Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Concert Channel
 http://45.167.1.138:8000/play/a04i
 #EXTINF:-1 tvg-name="Cornhole TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Cornhole TV
@@ -4893,6 +4929,8 @@ https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg1
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 #EXTINF:-1 tvg-name="Deadly Women" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Deadly Women
 https://d1mgh147xpmgs8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/DeadlyWomen_GB.m3u8
+#EXTINF:-1 tvg-name="DHE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",DHE
+http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-name="Dry Bar Comedy" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Dry Bar Comedy
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Ebony TV by Lionsgate [ ]" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Ebony TV by Lionsgate [ ]
@@ -4921,6 +4959,8 @@ http://23.237.104.106:8080/USA_FUSE/index.m3u8
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Genie K-Drama" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Genie K-Drama
 https://jmp2.uk/stvp-US2000012KX
+#EXTINF:-1 tvg-name="Golf Channel Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Golf Channel Latin America
+http://15.204.246.24:8080/GolfChannelHD/index.m3u8
 #EXTINF:-1 tvg-name="GOLFPASS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",GOLFPASS
 https://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8
 #EXTINF:-1 tvg-name="Great Entertainment Television" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Great Entertainment Television
@@ -5017,12 +5057,14 @@ https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/am
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
 #EXTINF:-1 tvg-name="Showtime Showcase" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Showtime Showcase
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
-#EXTINF:-1 tvg-name="Sony Movies (United States)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Sony Movies (United States)
-https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Channel Andes" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Sony Channel Andes
+http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-name="Sparkle Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Sparkle Movies
 https://61fc4f1a40a342daa23f92141853b7b4.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_SparkleMovies/playlist.m3u8
 #EXTINF:-1 tvg-name="Spirit TV [ ]" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Spirit TV [ ]
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel Latin America" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Star Channel Latin America
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-name="Starz" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Starz
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-name="Starz Comedy" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="United States",Starz Comedy
@@ -5115,6 +5157,8 @@ https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 tvg-name="CinemaWorld Vietnam" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Vietnam",CinemaWorld Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
+#EXTINF:-1 tvg-name="Cinemax Asia Vietnam" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Vietnam",Cinemax Asia Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-name="HTVC Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Vietnam",HTVC Movies
 https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-name="Music Box" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Vietnam",Music Box
@@ -5139,6 +5183,10 @@ http://htvajyal.mada.ps:8888/ajyal/index.m3u8
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="American Heroes Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA 2000s Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Adventure" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Amoral" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Amoral
 https://live.antenna-tv.com/amoral/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA China & Hong Kong" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA China & Hong Kong
@@ -5153,14 +5201,24 @@ https://live.antenna-tv.com/katastrofy/index.m3u8
 https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Fantasy" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Fantasy
 https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA German Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Horror" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Korean Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Korean Cinema
 https://live.antenna-tv.com/koreyskoe/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Mafia & Gangsters" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Mafia & Gangsters
 https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Martial Arts" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Monsters & Zombies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Monsters & Zombies
 https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA New Releases" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA War" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA War
 https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Westerns" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",ANTENNA Westerns
+https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-name="AXN Latin America Andes" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",AXN Latin America Andes
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-name="B+ TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",B+ TV
@@ -5257,8 +5315,6 @@ http://213.91.179.28:8000/play/a05y
 http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 tvg-name="Extrema Kids TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Extrema Kids TV
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-#EXTINF:-1 tvg-name="Farra Play" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Farra Play
-https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-name="Fashion TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Fashion TV
 https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 #EXTINF:-1 tvg-name="FashionTV (India)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",FashionTV (India)
@@ -5321,6 +5377,10 @@ https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/master.
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="JapanimTV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",JapanimTV
 https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-name="JimJam Europe" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",JimJam Europe
+http://212.5.144.156:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-name="KandelaTV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",KandelaTV
+https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
 #EXTINF:-1 tvg-name="Karaoke Channel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="KC2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",KC2
@@ -5335,8 +5395,6 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fd
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-name="Kung Fu+" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Kung Fu+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
-#EXTINF:-1 tvg-name="Law & Crime" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Law & Crime
-https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="LoL TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",LoL TV
 https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
 #EXTINF:-1 tvg-name="Love 2 Hate TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Love 2 Hate TV
@@ -5425,6 +5483,10 @@ http://181.78.79.131:8000/play/a0q9
 http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 #EXTINF:-1 tvg-name="Trace Sport Stars" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT Cocuk" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",TRT Cocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Diyanet Cocuk" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",TRT Diyanet Cocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="True History" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",True History
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="TV9 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",TV9 Bangla
@@ -5465,10 +5527,8 @@ https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
 https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8
 #EXTINF:-1 tvg-name="Vevo R&B" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Vevo R&B
 https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
-#EXTINF:-1 tvg-name="Viasat Kino (Ukraine)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Viasat Kino (Ukraine)
-http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-name="Viasat Kino Action" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Viasat Kino Action
-http://138.201.201.47/playlist.php?id=viasat_action
+#EXTINF:-1 tvg-name="Viasat Kino Comedy" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Viasat Kino Comedy
+http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-name="Vos y TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Review",Vos y TV
 https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Zee Bangla
@@ -5617,8 +5677,6 @@ http://45.186.254.75:8000/play/a05d/index.m3u8
 http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1 tvg-name="HUM Masala" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",HUM Masala
 http://38.101.217.46/HumMasala/index.m3u8
-#EXTINF:-1 tvg-name="iFilm Persian" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",iFilm Persian
-https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Indiyskoye Kino" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Indiyskoye Kino
 https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Jago News 24
@@ -5825,10 +5883,10 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/webapp/master.m3u8
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-name="Abella Danger" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Abella Danger
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791450.ts
+#EXTINF:-1 tvg-name="AJ Applegate" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",AJ Applegate
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791468.ts
 #EXTINF:-1 tvg-name="Alexis Texas" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Alexis Texas
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791469.ts
-#EXTINF:-1 tvg-name="Alura Jenson" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Alura Jenson
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791470.ts
 #EXTINF:-1 tvg-name="Amateur" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Amateur
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791471.ts
 #EXTINF:-1 tvg-name="Anal" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Anal
@@ -5837,12 +5895,10 @@ http://play.iptvxxx.net/anal.m3u8
 https://fasterwebtv.com/anal.m3u8
 #EXTINF:-1 tvg-name="Anal Mom" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Anal Mom
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791748.ts
+#EXTINF:-1 tvg-name="Anal Teen Angels" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Anal Teen Angels
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791749.ts
 #EXTINF:-1 tvg-name="Angel Smalls" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Angel Smalls
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791472.ts
-#EXTINF:-1 tvg-name="Angela White" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Angela White
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791473.ts
-#EXTINF:-1 tvg-name="Ass Parade" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Ass Parade
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791475.ts
 #EXTINF:-1 tvg-name="Ava Devine" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Ava Devine
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791476.ts
 #EXTINF:-1 tvg-name="Bang Bus" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Bang Bus
@@ -5854,8 +5910,6 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791480.ts
 #EXTINF:-1 tvg-name="BDSM" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",BDSM
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791481.ts
 #EXTINF:-1 tvg-name="Big Ass" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Big Ass
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791482.ts
-#EXTINF:-1 tvg-name="Big Ass" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Big Ass
 http://play.iptvxxx.net/bigass.m3u8
 #EXTINF:-1 tvg-name="Big Ass" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Big Ass
 https://fasterwebtv.com/bigass.m3u8
@@ -5879,8 +5933,6 @@ http://play.iptvxxx.net/blowjob.m3u8
 https://fasterwebtv.com/blowjob.m3u8
 #EXTINF:-1 tvg-name="Brand New Amateurs" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brand New Amateurs
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791755.ts
-#EXTINF:-1 tvg-name="Brazzers Europe" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brazzers Europe
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791757.ts
 #EXTINF:-1 tvg-name="Brazzers Extra" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brazzers Extra
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791758.ts
 #EXTINF:-1 tvg-name="Brazzers Rated" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brazzers Rated
@@ -5891,16 +5943,14 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791485.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791486.ts
 #EXTINF:-1 tvg-name="Brazzzers 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brazzzers 2
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791487.ts
-#EXTINF:-1 tvg-name="Brazzzers 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brazzzers 3
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791488.ts
-#EXTINF:-1 tvg-name="Bridgette B" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Bridgette B
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791489.ts
 #EXTINF:-1 tvg-name="Brunette" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Brunette
 http://play.iptvxxx.net/brunette.m3u8
 #EXTINF:-1 tvg-name="Brunette" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Brunette
 https://fasterwebtv.com/brunette.m3u8
 #EXTINF:-1 tvg-name="Casting Couch" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Casting Couch
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791490.ts
+#EXTINF:-1 tvg-name="Cathy Heaven" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Cathy Heaven
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791491.ts
 #EXTINF:-1 tvg-name="Cherie Deville" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Cherie Deville
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791492.ts
 #EXTINF:-1 tvg-name="Compilation" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Compilation
@@ -5926,13 +5976,11 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791767.ts
 #EXTINF:-1 tvg-name="Euro Girls On Girls" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Euro Girls On Girls
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791768.ts
 #EXTINF:-1 tvg-name="Evil Angel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Evil Angel
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791499.ts
-#EXTINF:-1 tvg-name="Evil Angel" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Evil Angel
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791769.ts
+#EXTINF:-1 tvg-name="Evolved Fights" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Evolved Fights
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791770.ts
 #EXTINF:-1 tvg-name="Fake Taxi 1" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Fake Taxi 1
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791500.ts
-#EXTINF:-1 tvg-name="Fake Taxi 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Fake Taxi 3
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791502.ts
 #EXTINF:-1 tvg-name="Fetish" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Fetish
 http://play.iptvxxx.net/fetish.m3u8
 #EXTINF:-1 tvg-name="Fetish" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Fetish
@@ -5947,8 +5995,6 @@ https://fasterwebtv.com/gay.m3u8
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791509.ts
 #EXTINF:-1 tvg-name="Gay 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Gay 3
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791510.ts
-#EXTINF:-1 tvg-name="Gay Latin" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Gay Latin
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791511.ts
 #EXTINF:-1 tvg-name="Glory Hole" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Glory Hole
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791776.ts
 #EXTINF:-1 tvg-name="Gloryhole" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Gloryhole
@@ -5958,15 +6004,19 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791513.ts
 #EXTINF:-1 tvg-name="Group 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Group 2
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791514.ts
 #EXTINF:-1 tvg-name="Hardcore" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Hardcore
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791515.ts
-#EXTINF:-1 tvg-name="Hardcore" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Hardcore
 http://play.iptvxxx.net/hardcore.m3u8
 #EXTINF:-1 tvg-name="Hardcore" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Hardcore
 https://fasterwebtv.com/hardcore.m3u8
 #EXTINF:-1 tvg-name="HerSphere [ ]" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",HerSphere [ ]
 https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
+#EXTINF:-1 tvg-name="Hilary Scott" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Hilary Scott
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791516.ts
 #EXTINF:-1 tvg-name="Holly Hendrix" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Holly Hendrix
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791517.ts
+#EXTINF:-1 tvg-name="Hookup Hotshot" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Hookup Hotshot
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791777.ts
+#EXTINF:-1 tvg-name="Hot Guys Fuck" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Hot Guys Fuck
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791778.ts
 #EXTINF:-1 tvg-name="Interracial" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Interracial
 http://play.iptvxxx.net/interracial.m3u8
 #EXTINF:-1 tvg-name="Interracial" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Interracial
@@ -5975,10 +6025,10 @@ https://fasterwebtv.com/interracial.m3u8
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791518.ts
 #EXTINF:-1 tvg-name="Jasmine Jae" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Jasmine Jae
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791519.ts
+#EXTINF:-1 tvg-name="Karma RX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Karma RX
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791520.ts
 #EXTINF:-1 tvg-name="Kelly Divine" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Kelly Divine
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791521.ts
-#EXTINF:-1 tvg-name="Kelsie Monroe" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Kelsie Monroe
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791522.ts
 #EXTINF:-1 tvg-name="Latina" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Latina
 http://play.iptvxxx.net/latina.m3u8
 #EXTINF:-1 tvg-name="Latina" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Latina
@@ -5987,14 +6037,14 @@ https://fasterwebtv.com/latina.m3u8
 http://play.iptvxxx.net/lesbian.m3u8
 #EXTINF:-1 tvg-name="Lesbian" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Lesbian
 https://fasterwebtv.com/lesbian.m3u8
+#EXTINF:-1 tvg-name="Lisa Ann" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Lisa Ann
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791524.ts
 #EXTINF:-1 tvg-name="Live Cams" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Live Cams
 http://play.iptvxxx.net/livecams.m3u8
 #EXTINF:-1 tvg-name="Live Cams" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Live Cams
 https://fasterwebtv.com/livecams.m3u8
 #EXTINF:-1 tvg-name="London Keyes" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",London Keyes
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791525.ts
-#EXTINF:-1 tvg-name="Luna Star" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Luna Star
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791526.ts
 #EXTINF:-1 tvg-name="m3u.Com Anal" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",m3u.Com Anal
 http://cdn.adultiptv.net/anal.m3u8
 #EXTINF:-1 tvg-name="m3u.Com Asian" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",m3u.Com Asian
@@ -6041,7 +6091,11 @@ http://cdn.adultiptv.net/russian.m3u8
 http://cdn.adultiptv.net/threesome.m3u8
 #EXTINF:-1 tvg-name="Mature" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Mature
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791527.ts
+#EXTINF:-1 tvg-name="Metro" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Metro
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791528.ts
 #EXTINF:-1 tvg-name="Mia Khalifa" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Mia Khalifa
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791529.ts
+#EXTINF:-1 tvg-name="Mia Khalifa" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Mia Khalifa
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791781.ts
 #EXTINF:-1 tvg-name="Milf" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Milf
 http://cdn.adultiptv.net/milf.m3u8
@@ -6053,14 +6107,10 @@ https://fasterwebtv.com/milf.m3u8
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791530.ts
 #EXTINF:-1 tvg-name="Milfs Stepmom" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Milfs Stepmom
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791438.ts
-#EXTINF:-1 tvg-name="My Daughter's Hot Friend" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",My Daughter's Hot Friend
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791782.ts
-#EXTINF:-1 tvg-name="My Dirty Maid" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",My Dirty Maid
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791532.ts
+#EXTINF:-1 tvg-name="Mom Lovers" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Mom Lovers
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791531.ts
 #EXTINF:-1 tvg-name="My FIrst Sex Teacher" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",My FIrst Sex Teacher
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791533.ts
-#EXTINF:-1 tvg-name="My Friends Hot Mom" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",My Friends Hot Mom
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791534.ts
 #EXTINF:-1 tvg-name="MyCam TV Anal" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",MyCam TV Anal
 https://live.mycamtv.com/anal.m3u8
 #EXTINF:-1 tvg-name="MyCam TV Blowjob" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",MyCam TV Blowjob
@@ -6095,8 +6145,6 @@ https://live.mycamtv.com/white.m3u8
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791784.ts
 #EXTINF:-1 tvg-name="Nicole Doshi" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Nicole Doshi
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791535.ts
-#EXTINF:-1 tvg-name="Nicolette Shea" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Nicolette Shea
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791536.ts
 #EXTINF:-1 tvg-name="Nina Elle" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Nina Elle
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791537.ts
 #EXTINF:-1 tvg-name="O LA LA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",O LA LA
@@ -6105,10 +6153,10 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791785.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791539.ts
 #EXTINF:-1 tvg-name="Pink Erotic 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 2
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791790.ts
+#EXTINF:-1 tvg-name="Pink Erotic 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 3
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791791.ts
 #EXTINF:-1 tvg-name="Pink Erotic 4" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 4
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791792.ts
-#EXTINF:-1 tvg-name="Pink Erotic 5" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 5
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791793.ts
 #EXTINF:-1 tvg-name="Pink Erotic 6" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 6
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791794.ts
 #EXTINF:-1 tvg-name="Pink Erotic 7" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pink Erotic 7
@@ -6125,8 +6173,8 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791563.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791564.ts
 #EXTINF:-1 tvg-name="PORNBOX 4K: JAYS POV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX 4K: JAYS POV
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791565.ts
-#EXTINF:-1 tvg-name="PORNBOX 4K: NANNY SPY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX 4K: NANNY SPY
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791567.ts
+#EXTINF:-1 tvg-name="PORNBOX 4K: LUBED PORN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX 4K: LUBED PORN
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791566.ts
 #EXTINF:-1 tvg-name="PORNBOX 4K: SPANK MONSTER" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX 4K: SPANK MONSTER
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791568.ts
 #EXTINF:-1 tvg-name="PORNBOX 4K: SPY FAM" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX 4K: SPY FAM
@@ -6151,8 +6199,12 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791587.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791588.ts
 #EXTINF:-1 tvg-name="PORNBOX: ASIAN FOOTJOB" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: ASIAN FOOTJOB
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791589.ts
+#EXTINF:-1 tvg-name="PORNBOX: ATK GIRLFRIENDS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: ATK GIRLFRIENDS
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791590.ts
 #EXTINF:-1 tvg-name="PORNBOX: AV TAXI" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: AV TAXI
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791591.ts
+#EXTINF:-1 tvg-name="PORNBOX: BABES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BABES
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791592.ts
 #EXTINF:-1 tvg-name="PORNBOX: BANG BROS NETWORK" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BANG BROS NETWORK
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791593.ts
 #EXTINF:-1 tvg-name="PORNBOX: BIG BOOTY CITY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BIG BOOTY CITY
@@ -6161,32 +6213,34 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791594.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791595.ts
 #EXTINF:-1 tvg-name="PORNBOX: BLOW ME POV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BLOW ME POV
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791596.ts
+#EXTINF:-1 tvg-name="PORNBOX: BOX OF PORN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BOX OF PORN
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791597.ts
 #EXTINF:-1 tvg-name="PORNBOX: BRAZZERS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BRAZZERS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791599.ts
-#EXTINF:-1 tvg-name="PORNBOX: BUMS BUS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: BUMS BUS
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791600.ts
 #EXTINF:-1 tvg-name="PORNBOX: CASTING COUCH" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: CASTING COUCH
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791601.ts
 #EXTINF:-1 tvg-name="PORNBOX: DAGFS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DAGFS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791603.ts
+#EXTINF:-1 tvg-name="PORNBOX: DDF BUSTY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DDF BUSTY
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791604.ts
 #EXTINF:-1 tvg-name="PORNBOX: DEEPER" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DEEPER
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791605.ts
 #EXTINF:-1 tvg-name="PORNBOX: DIGITAL PLAYGROUND" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DIGITAL PLAYGROUND
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791606.ts
 #EXTINF:-1 tvg-name="PORNBOX: DOGFART NETWORK" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DOGFART NETWORK
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791608.ts
+#EXTINF:-1 tvg-name="PORNBOX: DORCEL CLUB" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DORCEL CLUB
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791609.ts
 #EXTINF:-1 tvg-name="PORNBOX: DREAMROOM" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: DREAMROOM
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791610.ts
-#EXTINF:-1 tvg-name="PORNBOX: EXOTIC" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: EXOTIC
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791611.ts
 #EXTINF:-1 tvg-name="PORNBOX: FAKE HOSTEL" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FAKE HOSTEL
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791612.ts
 #EXTINF:-1 tvg-name="PORNBOX: FAKE TAXI" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FAKE TAXI
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791613.ts
 #EXTINF:-1 tvg-name="PORNBOX: FAMILY STROKES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FAMILY STROKES
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791614.ts
-#EXTINF:-1 tvg-name="PORNBOX: FAMILY SWAP XXX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FAMILY SWAP XXX
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791615.ts
+#EXTINF:-1 tvg-name="PORNBOX: FAPADOO" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FAPADOO
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791616.ts
 #EXTINF:-1 tvg-name="PORNBOX: FILTHY KINGS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FILTHY KINGS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791617.ts
 #EXTINF:-1 tvg-name="PORNBOX: FIRST ANAL QUEST" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: FIRST ANAL QUEST
@@ -6197,26 +6251,24 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791619.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791620.ts
 #EXTINF:-1 tvg-name="PORNBOX: GANGBANG CREAMPIE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: GANGBANG CREAMPIE
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791621.ts
-#EXTINF:-1 tvg-name="PORNBOX: GOTMYLF" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: GOTMYLF
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791622.ts
 #EXTINF:-1 tvg-name="PORNBOX: HENTAINED" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HENTAINED
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791623.ts
 #EXTINF:-1 tvg-name="PORNBOX: HER LIMIT" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HER LIMIT
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791624.ts
-#EXTINF:-1 tvg-name="PORNBOX: HOLED" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HOLED
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791625.ts
 #EXTINF:-1 tvg-name="PORNBOX: HORNY DREAM BABEZ" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HORNY DREAM BABEZ
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791626.ts
 #EXTINF:-1 tvg-name="PORNBOX: HORNY HOSTEL" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HORNY HOSTEL
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791627.ts
+#EXTINF:-1 tvg-name="PORNBOX: HOT WIFE XXX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HOT WIFE XXX
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791628.ts
 #EXTINF:-1 tvg-name="PORNBOX: HUSSIE PASS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: HUSSIE PASS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791629.ts
 #EXTINF:-1 tvg-name="PORNBOX: INTERRACIAL PASS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: INTERRACIAL PASS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791630.ts
 #EXTINF:-1 tvg-name="PORNBOX: JOI BABES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: JOI BABES
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791632.ts
-#EXTINF:-1 tvg-name="PORNBOX: KINKY FAMILY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: KINKY FAMILY
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791633.ts
+#EXTINF:-1 tvg-name="PORNBOX: KINKY INLAWS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: KINKY INLAWS
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791634.ts
 #EXTINF:-1 tvg-name="PORNBOX: KINKY SPA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: KINKY SPA
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791635.ts
 #EXTINF:-1 tvg-name="PORNBOX: LETHAL TEENS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: LETHAL TEENS
@@ -6237,12 +6289,12 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791643.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791644.ts
 #EXTINF:-1 tvg-name="PORNBOX: MASSAGE ROOMS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MASSAGE ROOMS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791645.ts
+#EXTINF:-1 tvg-name="PORNBOX: MAX J" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MAX J
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791646.ts
 #EXTINF:-1 tvg-name="PORNBOX: MOFOS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MOFOS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791648.ts
 #EXTINF:-1 tvg-name="PORNBOX: MOM TEACH SEX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MOM TEACH SEX
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791649.ts
-#EXTINF:-1 tvg-name="PORNBOX: MOM XXX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MOM XXX
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791650.ts
 #EXTINF:-1 tvg-name="PORNBOX: MY 18 TEENS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MY 18 TEENS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791652.ts
 #EXTINF:-1 tvg-name="PORNBOX: MY DIRTY HOBBY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: MY DIRTY HOBBY
@@ -6267,8 +6319,12 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791662.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791663.ts
 #EXTINF:-1 tvg-name="PORNBOX: PERV MOM" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PERV MOM
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791664.ts
+#EXTINF:-1 tvg-name="PORNBOX: POOKSI" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: POOKSI
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791665.ts
 #EXTINF:-1 tvg-name="PORNBOX: PORN WORLD HARDCORE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PORN WORLD HARDCORE
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791666.ts
+#EXTINF:-1 tvg-name="PORNBOX: PORNHOCHIC" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PORNHOCHIC
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791667.ts
 #EXTINF:-1 tvg-name="PORNBOX: POV MASTERS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: POV MASTERS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791668.ts
 #EXTINF:-1 tvg-name="PORNBOX: PRIVATE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PRIVATE
@@ -6277,8 +6333,6 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791669.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791670.ts
 #EXTINF:-1 tvg-name="PORNBOX: PUBA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PUBA
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791671.ts
-#EXTINF:-1 tvg-name="PORNBOX: PUBLIC AGENT" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: PUBLIC AGENT
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791672.ts
 #EXTINF:-1 tvg-name="PORNBOX: RAW ATTACK" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: RAW ATTACK
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791674.ts
 #EXTINF:-1 tvg-name="PORNBOX: REALITY JUNKIES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: REALITY JUNKIES
@@ -6293,20 +6347,12 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791678.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791679.ts
 #EXTINF:-1 tvg-name="PORNBOX: SOFIE MARIE XXX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: SOFIE MARIE XXX
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791680.ts
-#EXTINF:-1 tvg-name="PORNBOX: STROKIES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: STROKIES
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791683.ts
 #EXTINF:-1 tvg-name="PORNBOX: SUGAR BABES TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: SUGAR BABES TV
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791684.ts
 #EXTINF:-1 tvg-name="PORNBOX: SWEET SINNER" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: SWEET SINNER
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791685.ts
 #EXTINF:-1 tvg-name="PORNBOX: SWEETHEART PORN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: SWEETHEART PORN
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791686.ts
-#EXTINF:-1 tvg-name="PORNBOX: THE WHITE BOXXX" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: THE WHITE BOXXX
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791687.ts
-#EXTINF:-1 tvg-name="PORNBOX: TRUE AMATEURS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: TRUE AMATEURS
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791688.ts
-#EXTINF:-1 tvg-name="PORNBOX: TWISTY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",PORNBOX: TWISTY
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791691.ts
 #EXTINF:-1 tvg-name="Pornstar" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pornstar
 http://play.iptvxxx.net/pornstar.m3u8
 #EXTINF:-1 tvg-name="Pornstar" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Pornstar
@@ -6319,14 +6365,14 @@ https://fasterwebtv.com/pov.m3u8
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791798.ts
 #EXTINF:-1 tvg-name="Pure Taboo" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Pure Taboo
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791544.ts
+#EXTINF:-1 tvg-name="Rated 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Rated 3
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791547.ts
 #EXTINF:-1 tvg-name="Real Wife Stories" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Real Wife Stories
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791801.ts
 #EXTINF:-1 tvg-name="Reality Kings" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Reality Kings
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791548.ts
 #EXTINF:-1 tvg-name="Reality Kings" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Reality Kings
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791802.ts
-#EXTINF:-1 tvg-name="Riley Reid" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Riley Reid
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791550.ts
 #EXTINF:-1 tvg-name="Rough" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Rough
 http://play.iptvxxx.net/rough.m3u8
 #EXTINF:-1 tvg-name="Rough" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Rough
@@ -6335,6 +6381,8 @@ https://fasterwebtv.com/rough.m3u8
 http://play.iptvxxx.net/russian.m3u8
 #EXTINF:-1 tvg-name="Russian" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Russian
 https://fasterwebtv.com/russian.m3u8
+#EXTINF:-1 tvg-name="Sexto Sento" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Sexto Sento
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791803.ts
 #EXTINF:-1 tvg-name="ShopLyfter" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",ShopLyfter
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791552.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: ABELLA DANGER" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: ABELLA DANGER
@@ -6345,6 +6393,8 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791695.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791696.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: ANGELA WHITE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: ANGELA WHITE
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791697.ts
+#EXTINF:-1 tvg-name="STARS EXCLUSIVE: ARIANA MARIE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: ARIANA MARIE
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791698.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: AUGUST AMES" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: AUGUST AMES
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791699.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: AUTUMN FALLS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: AUTUMN FALLS
@@ -6357,8 +6407,6 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791702.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791703.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: ELSA JEAN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: ELSA JEAN
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791704.ts
-#EXTINF:-1 tvg-name="STARS EXCLUSIVE: EMILY WILLIS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: EMILY WILLIS
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791705.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: EVA LOVIA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: EVA LOVIA
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791706.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: GINA VALENTINA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: GINA VALENTINA
@@ -6371,14 +6419,14 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791710.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791711.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: LISA ANN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: LISA ANN
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791712.ts
-#EXTINF:-1 tvg-name="STARS EXCLUSIVE: MADISON IVY" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: MADISON IVY
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791713.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: MIA MALKOVA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: MIA MALKOVA
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791714.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: NICOLE ANISTON" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: NICOLE ANISTON
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791715.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: RILEY REID" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: RILEY REID
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791716.ts
+#EXTINF:-1 tvg-name="STARS EXCLUSIVE: UMA JOLIE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: UMA JOLIE
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791717.ts
 #EXTINF:-1 tvg-name="STARS EXCLUSIVE: VALENTINA NAPPI" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",STARS EXCLUSIVE: VALENTINA NAPPI
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791718.ts
 #EXTINF:-1 tvg-name="Stingray Pop Adult" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Stingray Pop Adult
@@ -6389,6 +6437,8 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791554.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791555.ts
 #EXTINF:-1 tvg-name="Teen" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Teen
 https://fasterwebtv.com/teen.m3u8
+#EXTINF:-1 tvg-name="Teen Red TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Teen Red TV
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791806.ts
 #EXTINF:-1 tvg-name="Threesome" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Threesome
 http://play.iptvxxx.net/threesome.m3u8
 #EXTINF:-1 tvg-name="Threesome" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Backup",Threesome
@@ -6411,36 +6461,44 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791720.ts
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791721.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: CHESSIE RAE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: CHESSIE RAE
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791722.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: DIANA DANIELS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: DIANA DANIELS
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791723.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: ELLA KOJIRO" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: ELLA KOJIRO
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791724.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: KRISS KISS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: KRISS KISS
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791725.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: LEAH MEOW" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: LEAH MEOW
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791726.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: LUXURYGIRL" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: LUXURYGIRL
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791727.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: MIKANIKA69" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: MIKANIKA69
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791728.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: MINI DIVA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: MINI DIVA
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791729.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: MOLLYREDWOLF" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: MOLLYREDWOLF
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791730.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: NOFACEGIRL" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: NOFACEGIRL
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791731.ts
-#EXTINF:-1 tvg-name="VERIFIED AMATEURS: PAMSNUSNU" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: PAMSNUSNU
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791734.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: NOTSOAMATEUR" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: NOTSOAMATEUR
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791732.ts
+#EXTINF:-1 tvg-name="VERIFIED AMATEURS: NYNA FERRAGNI" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: NYNA FERRAGNI
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791733.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: PURPLE BITCH" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: PURPLE BITCH
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791735.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: REISLIN" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: REISLIN
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791736.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: SECRETCRUSH" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: SECRETCRUSH
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791737.ts
-#EXTINF:-1 tvg-name="VERIFIED AMATEURS: SHAIDEN ROUGE" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: SHAIDEN ROUGE
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791738.ts
-#EXTINF:-1 tvg-name="VERIFIED AMATEURS: SOLAZOLA" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: SOLAZOLA
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791739.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: TESSA WINTERS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: TESSA WINTERS
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791741.ts
 #EXTINF:-1 tvg-name="VERIFIED AMATEURS: TINNA ANGEL" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: TINNA ANGEL
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791742.ts
-#EXTINF:-1 tvg-name="VERIFIED AMATEURS: YINYLEON" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",VERIFIED AMATEURS: YINYLEON
-http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791743.ts
+#EXTINF:-1 tvg-name="Veronica Avluv" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Veronica Avluv
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791559.ts
+#EXTINF:-1 tvg-name="Wank It Now" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Adult",Wank It Now
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791812.ts
 #EXTINF:-1 tvg-name="6 TV Telugu (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",6 TV Telugu (576p)
 https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
-#EXTINF:-1 tvg-name="9 Plus News (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",9 Plus News (1080p)
-https://stream.ottlive.co.in/9plusnews/index.m3u8
 #EXTINF:-1 tvg-name="10 TV (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="News",10 TV (720p)
 https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 #EXTINF:-1 tvg-name="Aadinath TV (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Religious",Aadinath TV (576p)
@@ -6763,6 +6821,8 @@ https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 https://legitpro.co.in/nsc9/index.m3u8
 #EXTINF:-1 tvg-name="Om Shanti" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Religious",Om Shanti
 https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8
+#EXTINF:-1 tvg-name="OM TV (576p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Religious",OM TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
 #EXTINF:-1 tvg-name="Padharo SA (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Religious",Padharo SA (720p)
 https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="PMC Telugu (1080p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="Religious",PMC Telugu (1080p)
